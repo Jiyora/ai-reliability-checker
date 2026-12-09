@@ -83,9 +83,9 @@ if st.button("بررسی اعتبار پاسخ"):
 
             st.write(f"**نتیجه: {status}**")
 
-         if information and status != "نیازمند بررسی":
-    st.write(f"اطلاعات مرجع: {information['fact']}")
-    st.caption(f"منبع: {information['source']}")
+           if information and status != "نیازمند بررسی":
+      st.write(f"اطلاعات مرجع: {information['fact']}")
+      st.caption(f"منبع: {information['source']}")
 
             st.divider()
     else:
