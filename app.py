@@ -71,6 +71,7 @@ answer = st.text_area(
     placeholder="متن پاسخ هوش مصنوعی را اینجا وارد کنید..."
 )
 
+
 if st.button("بررسی اعتبار پاسخ"):
     if answer.strip():
         claims = split_into_claims(answer)
@@ -83,10 +84,11 @@ if st.button("بررسی اعتبار پاسخ"):
 
             st.write(f"**نتیجه: {status}**")
 
-           if information and status != "نیازمند بررسی":
-      st.write(f"اطلاعات مرجع: {information['fact']}")
-      st.caption(f"منبع: {information['source']}")
+            if information and status != "نیازمند بررسی":
+                st.write(f"اطلاعات مرجع: {information['fact']}")
+                st.caption(f"منبع: {information['source']}")
 
             st.divider()
     else:
         st.warning("لطفاً ابتدا یک متن وارد کنید.")
+
